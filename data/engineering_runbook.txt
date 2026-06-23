@@ -1,0 +1,5 @@
+Engineering staff participate in an on-call rotation.
+
+Critical incidents require escalation within 15 minutes.
+
+Service outages must be documented in the incident tracker.

@@ -1,0 +1,170 @@
+Human Resources Document Retention Policy
+1. Purpose
+
+The purpose of this Human Resources (HR) Document Retention Policy is to establish guidelines for the creation, maintenance, storage, retention, and disposal of employee-related records. Proper document retention helps ensure compliance with applicable laws, protects employee privacy, supports business operations, and reduces legal and operational risks.
+
+This policy provides a consistent framework for managing HR records throughout their lifecycle.
+
+2. Scope
+
+This policy applies to:
+
+All employees, managers, contractors, and HR personnel.
+All HR-related documents maintained in physical or electronic format.
+Employee records generated, received, or maintained by the organization.
+
+Covered records include, but are not limited to:
+
+Personnel files
+Recruitment records
+Payroll records
+Benefits documentation
+Training records
+Performance evaluations
+Leave and attendance records
+Disciplinary records
+Separation and termination records
+3. Policy Statement
+
+The organization shall retain HR documents for specified periods based on legal, regulatory, operational, and business requirements. Documents must be stored securely and protected from unauthorized access, disclosure, modification, or destruction.
+
+At the end of the retention period, records may be securely destroyed unless subject to a legal hold, investigation, audit, or other business requirement.
+
+4. Roles and Responsibilities
+Human Resources Department
+
+The HR Department is responsible for:
+
+Maintaining employee records.
+Ensuring compliance with retention requirements.
+Monitoring retention schedules.
+Coordinating secure destruction of records.
+Responding to audits and legal requests.
+Managers and Supervisors
+
+Managers are responsible for:
+
+Providing accurate documentation to HR.
+Maintaining confidentiality of employee information.
+Following document retention procedures.
+Employees
+
+Employees must:
+
+Protect confidential information.
+Follow company policies regarding records management.
+Report suspected unauthorized access to records.
+5. Record Storage and Security
+
+HR records shall be stored using appropriate safeguards, including:
+
+Physical Records
+Locked filing cabinets.
+Restricted access areas.
+Controlled distribution procedures.
+Electronic Records
+Password-protected systems.
+Role-based access controls.
+Data backup and recovery processes.
+Encryption where appropriate.
+
+Access to employee information shall be limited to authorized personnel with a legitimate business need.
+
+6. Retention Schedule
+
+The following retention periods are provided as general guidelines:
+
+Record Type	Retention Period
+Employment Applications (Non-Hired Candidates)	2 Years
+Personnel Files	Duration of Employment + 7 Years
+Performance Reviews	7 Years
+Payroll Records	7 Years
+Attendance Records	3 Years
+Training Records	5 Years
+Benefits Records	7 Years
+Medical and Leave Records	7 Years
+Disciplinary Records	5 Years After Resolution
+Termination Records	7 Years After Separation
+
+The organization may modify retention periods to comply with applicable laws and business requirements.
+
+7. Legal Holds
+
+If the organization becomes aware of pending or anticipated litigation, government investigation, audit, or regulatory review, a legal hold may be issued.
+
+During a legal hold:
+
+Relevant records must not be altered or destroyed.
+Normal destruction schedules shall be suspended.
+Employees must preserve all identified records.
+
+The legal hold remains in effect until formally released by authorized management or legal counsel.
+
+8. Record Disposal
+
+At the expiration of the applicable retention period, records may be disposed of securely.
+
+Paper Records
+
+Paper documents containing confidential information shall be:
+
+Shredded,
+Pulverized, or
+Destroyed using approved methods.
+Electronic Records
+
+Electronic records shall be:
+
+Permanently deleted,
+Removed from backup systems where feasible, and
+Destroyed in accordance with IT security procedures.
+
+Disposal activities should be documented when required.
+
+9. Confidentiality and Privacy
+
+Employee information is confidential and shall be handled with appropriate care.
+
+Confidential information includes:
+
+Personal identification information
+Compensation information
+Medical information
+Performance records
+Disciplinary records
+
+Unauthorized disclosure, copying, or use of employee records may result in disciplinary action.
+
+10. Policy Violations
+
+Failure to comply with this policy may result in:
+
+Corrective action
+Disciplinary measures
+Revocation of system access
+Legal consequences where applicable
+
+Management reserves the right to investigate any suspected violations.
+
+11. Policy Review
+
+This policy shall be reviewed periodically and updated as necessary to reflect changes in:
+
+Legal requirements
+Regulatory obligations
+Business operations
+Organizational practices
+
+The Human Resources Department is responsible for maintaining the current version of this policy.
+
+12. Approval
+
+Policy Owner: Human Resources Department
+
+Effective Date: ___________________
+
+Review Date: ___________________
+
+Approved By: ___________________
+
+Signature: ___________________
